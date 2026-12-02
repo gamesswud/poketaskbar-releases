@@ -45,9 +45,9 @@ h1,h2,h3{text-wrap:balance}
 .vid{display:block;width:100%;height:auto;background:#1F2433}
 .camada{position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden}
 .camada > *{position:absolute;will-change:transform}
-#pokedex,#cartas,#golpes{position:relative;overflow-x:clip}
+#pokedex,#cartas{position:relative;overflow-x:clip}
 #desktop{overflow-x:clip}
-#pokedex > :not(.camada),#cartas > :not(.camada),#golpes > :not(.camada){position:relative;z-index:1}
+#pokedex > :not(.camada),#cartas > :not(.camada){position:relative;z-index:1}
 #desktop > .area{position:relative;z-index:1}
 /* Pokédex */
 #pokedex .entrada .t .sp{--k:.68}
@@ -330,8 +330,23 @@ h1,h2,h3{text-wrap:balance}
   <div class="sec in centro" style="padding-top:0">
     <span class="rot">NO COMANDO</span><h2>Sentou Para Jogar? Agora É RPG.</h2><p>Não quer deixar no idle? Capture Pokémon com chance aumentada, escolha seus golpes manualmente com estratégia igual à do competitivo e equipe seu time com itens exclusivos!</p>
     <div class="bolas"><img class="px" src="img/bola_poke.png" alt="Poké Ball"><img class="px" src="img/bola_great.png" alt="Great Ball"><img class="px" src="img/bola_ultra.png" alt="Ultra Ball"><img class="px" src="img/bola_master.png" alt="Master Ball"></div>
-    <video class="faixa vid" src="vid/gotcha.mp4" poster="vid/gotcha.jpg" autoplay muted loop playsinline preload="auto" aria-label="Captura com pokébola e a tela GOTCHA"></video>
-    <div class="linha-btn" style="margin-top:22px;justify-content:center"><a class="btn contorno" href="#golpes">Ver Os Golpes ★</a></div>
+    <h3 class="cg-titulo">Golpes Com Animações Autorais E Efeitos Incríveis!</h3>
+    <div class="cg" id="golpes" role="region" aria-roledescription="carrossel" aria-label="Golpes do jogo">
+      <div class="cg-janela">
+        <div class="cg-slide" role="group" aria-label="GOTCHA!"><video class="vid" src="vid/gotcha.mp4" poster="vid/gotcha.jpg" autoplay muted loop playsinline preload="auto" aria-label="Captura com pokébola e a tela GOTCHA"></video>
+          <div class="cg-info"><b class="cg-nome">GOTCHA!</b><div class="cg-chips"><span class="chip" style="background:#E3350D;color:#FFFFFF">CAPTURA</span><span class="chip quem">POKÉ BALL</span></div></div></div>
+        <div class="cg-slide" role="group" aria-label="Blizzard"><video class="vid" src="vid/blizzard.mp4" poster="vid/blizzard.jpg" muted loop playsinline preload="metadata" aria-label="Articuno usando Blizzard na Floresta de Viridian"></video>
+          <div class="cg-info"><b class="cg-nome">Blizzard</b><div class="cg-chips"><span class="chip" style="background:#80DEEA">GELO</span><span class="chip quem">ARTICUNO</span><span class="chip quem">EM ÁREA</span></div></div></div>
+        <div class="cg-slide" role="group" aria-label="Flamethrower"><video class="vid" src="vid/flamethrower.mp4" poster="vid/flamethrower.jpg" muted loop playsinline preload="metadata" aria-label="Charizard usando Flamethrower"></video>
+          <div class="cg-info"><b class="cg-nome">Flamethrower</b><div class="cg-chips"><span class="chip" style="background:#FF7043">FOGO</span><span class="chip quem">CHARIZARD</span><span class="chip quem">EM ÁREA</span></div></div></div>
+        <div class="cg-slide" role="group" aria-label="Thunder"><video class="vid" src="vid/thunder.mp4" poster="vid/thunder.jpg" muted loop playsinline preload="metadata" aria-label="Raichu usando Thunder"></video>
+          <div class="cg-info"><b class="cg-nome">Thunder</b><div class="cg-chips"><span class="chip" style="background:#FFEE58">ELÉTRICO</span><span class="chip quem">RAICHU</span><span class="chip quem">EM ÁREA</span></div></div></div>
+        <div class="cg-slide" role="group" aria-label="Surf"><video class="vid" src="vid/surf.mp4" poster="vid/surf.jpg" muted loop playsinline preload="metadata" aria-label="Blastoise usando Surf no PvP"></video>
+          <div class="cg-info"><b class="cg-nome">Surf</b><div class="cg-chips"><span class="chip" style="background:#42A5F5">ÁGUA</span><span class="chip quem">BLASTOISE</span><span class="chip quem">EM ÁREA</span></div></div></div>
+      </div>
+      <button type="button" class="cg-seta ant" aria-label="Golpe anterior"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M15 4 7 12l8 8" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="cg-seta prox" aria-label="Próximo golpe"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M9 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <div class="cg-pontos"><button type="button" aria-label="Ver GOTCHA!"></button><button type="button" aria-label="Ver Blizzard"></button><button type="button" aria-label="Ver Flamethrower"></button><button type="button" aria-label="Ver Thunder"></button><button type="button" aria-label="Ver Surf"></button></div>
+    </div>
     <div class="booster">
       <div class="bc"><b>PvP Por Turnos</b><span>Monte o time, escolha golpe e alvo, suba no ranking contra outros treinadores.</span></div>
       <div class="bc"><b>Clãs E Chefe Em Coop</b><span>Até 3 treinadores na mesma luta contra um lendário, com ranking entre clãs.</span></div>
@@ -377,52 +392,8 @@ h1,h2,h3{text-wrap:balance}
   </div>
   <div class="rodape"><div class="in"><span>PokeTaskBar · Beta</span><span>Sprites animados da arena: PMD SpriteCollab (CC BY-NC 4.0), usados com permissão dos artistas.</span></div></div>
 </section>
-<section id="golpes" class="base" aria-label="Golpes" hidden>
-  <div class="in">
-    <div class="topo-g2"><a class="voltar" href="#cartas">← Voltar</a>
-      <span class="rot">GRAVADOS DIRETO DO JOGO</span>
-      <h1>Golpes Com Animações Autorais E Efeitos Incríveis!</h1>
-    </div>
-    <div class="lista-golpes">
-      <article class="golpe"><div class="quadro"><video class="vid" src="vid/blizzard.mp4" poster="vid/blizzard.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Articuno usando Blizzard na Floresta de Viridian"></video></div>
-        <div class="info"><h2 class="nome">Blizzard</h2><div class="chips"><span class="chip" style="background:#80DEEA">GELO</span><span class="chip quem">ARTICUNO</span><span class="chip quem">EM ÁREA</span></div></div></article>
-      <article class="golpe"><div class="quadro"><video class="vid" src="vid/flamethrower.mp4" poster="vid/flamethrower.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Charizard usando Flamethrower"></video></div>
-        <div class="info"><h2 class="nome">Flamethrower</h2><div class="chips"><span class="chip" style="background:#FF7043">FOGO</span><span class="chip quem">CHARIZARD</span><span class="chip quem">EM ÁREA</span></div></div></article>
-      <article class="golpe"><div class="quadro"><video class="vid" src="vid/thunder.mp4" poster="vid/thunder.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Raichu usando Thunder"></video></div>
-        <div class="info"><h2 class="nome">Thunder</h2><div class="chips"><span class="chip" style="background:#FFEE58">ELÉTRICO</span><span class="chip quem">RAICHU</span><span class="chip quem">EM ÁREA</span></div></div></article>
-      <article class="golpe"><div class="quadro"><video class="vid" src="vid/surf.mp4" poster="vid/surf.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Blastoise usando Surf no PvP"></video></div>
-        <div class="info"><h2 class="nome">Surf</h2><div class="chips"><span class="chip" style="background:#42A5F5">ÁGUA</span><span class="chip quem">BLASTOISE</span><span class="chip quem">EM ÁREA</span></div></div></article>
-      <article class="golpe"><div class="quadro"><video class="vid" src="vid/gotcha.mp4" poster="vid/gotcha.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Captura com pokébola e a tela GOTCHA"></video></div>
-        <div class="info"><h2 class="nome">GOTCHA!</h2><div class="chips"><span class="chip" style="background:#E3350D;color:#FFFFFF">CAPTURA</span><span class="chip quem">POKÉ BALL</span></div></div></article>
-    </div>
-    <div class="fim-g"><a class="btn ouro-g" href="#cartas">Voltar</a></div>
-  </div>
-</section>
+
 <style>
-/* GOLPES: palco escuro de arena; cada golpe é um loop real do jogo com os efeitos autorais */
-#golpes{background:#0E1120;color:#E8EBF4;padding-bottom:40px}
-#golpes .topo-g{padding-block:80px 40px;display:flex;flex-direction:column;gap:16px;max-width:760px}
-#golpes .rot{font-family:var(--f-px);font-size:13px;letter-spacing:.12em;color:#FF6A47}
-#golpes h1{font-family:var(--f-d);font-weight:900;font-size:clamp(44px,7vw,96px);line-height:.95;letter-spacing:-.035em;margin:0;color:#fff}
-#golpes h1 span{background:linear-gradient(90deg,#FF6A47,#FFCB05,#7FE3F5);-webkit-background-clip:text;background-clip:text;color:transparent}
-#golpes .lead{font-size:19px;line-height:1.6;color:#B9C0D4;max-width:58ch;margin:0}
-#golpes .destaque{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:28px;align-items:center;margin-bottom:40px}
-#golpes .quadro{border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 30px 70px rgba(0,0,0,.55);background:#000}
-#golpes .info{display:flex;flex-direction:column;gap:10px}
-#golpes .nome{font-family:var(--f-d);font-weight:900;font-size:clamp(28px,3.4vw,44px);line-height:1;letter-spacing:-.02em;color:#fff;margin:0}
-#golpes .pt{font-size:15px;color:#8F97AD}
-#golpes .chips{display:flex;gap:8px;flex-wrap:wrap}
-#golpes .chip{font-family:var(--f-px);font-size:12px;letter-spacing:.06em;padding:5px 10px;border-radius:6px;color:#0E1120}
-#golpes .chip.quem{background:#232A40;color:#E8EBF4}
-#golpes .desc{font-size:16px;line-height:1.55;color:#B9C0D4;margin:0}
-#golpes .grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 28px}
-#golpes .cartao{display:flex;flex-direction:column;gap:14px}
-#golpes .cartao .linha{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
-#golpes .rodape-g{margin-top:56px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;border-top:1px solid #232A40;padding-top:28px}
-#golpes .rodape-g p{margin:0;color:#8F97AD;font-size:15px;max-width:60ch}
-#golpes .b-g{background:#FF6A47;color:#0E1120;box-shadow:0 5px 0 #A83A20}
-#golpes .luz-tipo{width:520px;height:520px;border-radius:50%;filter:blur(90px);opacity:.28}
-@media (max-width:860px){#golpes .destaque,#golpes .grade{grid-template-columns:minmax(0,1fr)}}
 
 /* cartas v6: sprite recortado e centrado; cores de tipo do jogo (coresDosTipos); shiny = brilho do jogo (vfx_shiny.dart) */
 .carta .ar{align-items:center;container-type:size;position:relative}
@@ -510,28 +481,7 @@ body{margin:0;background:#27040A}
 
 @media (max-width:860px){.pdx .marca span.gbt{font-size:11px}.pdx .lente{width:36px;height:36px}}
 
-#golpes{background:linear-gradient(180deg,#36060D 0%,#27040A 40%,#1B0306 100%)}
-#golpes .voltar{display:inline-block;margin-bottom:22px;color:#FFCB05;font-weight:800;text-decoration:none;font-size:16px}
-#golpes .voltar:hover{text-decoration:underline}
 
-/* Golpes v12: um formato só para todos os golpes */
-#golpes{color:#F3E6E8;padding-block:40px 80px}
-#golpes .topo-g2{display:flex;flex-direction:column;align-items:center;text-align:center;padding-block:24px 40px}
-#golpes .topo-g2 .voltar{align-self:flex-start}
-#golpes .topo-g2 .rot{font-family:var(--f-px);font-size:13px;letter-spacing:.12em;color:#FFCB05;margin-bottom:12px}
-#golpes .topo-g2 h1{font-family:var(--f-d);font-weight:900;font-size:clamp(32px,4.6vw,60px);line-height:1.05;letter-spacing:-.03em;margin:0;color:#fff;max-width:20ch}
-#golpes .lista-golpes{display:flex;flex-direction:column;gap:36px;max-width:980px;margin:0 auto}
-#golpes .golpe{background:#6E1222;border-radius:16px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.35);border-top:6px solid #FFCB05}
-#golpes .golpe .quadro{aspect-ratio:1280/384;background:#1F2433}
-#golpes .golpe .quadro .vid{width:100%;height:100%;object-fit:cover;display:block}
-#golpes .golpe .info{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:22px 24px 26px}
-#golpes .golpe .nome{font-family:var(--f-d);font-weight:900;font-size:clamp(28px,3.4vw,40px);line-height:1;margin:0;color:#fff;letter-spacing:-.02em}
-#golpes .golpe .chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
-#golpes .golpe .chip{font-family:var(--f-px);font-size:12px;letter-spacing:.08em;padding:5px 10px;border-radius:6px;color:#1E2333}
-#golpes .golpe .chip.quem{background:#4A0912;color:#F3E6E8}
-#golpes .golpe .desc{margin:0;font-size:17px;line-height:1.55;color:#EBD3D7;max-width:56ch}
-#golpes .fim-g{display:flex;justify-content:center;margin-top:44px}
-#golpes .ouro-g{background:#FFCB05;color:#2B3350;box-shadow:0 5px 0 #A88600}
 
 /* topo no celular: tudo numa linha só */
 @media (max-width:560px){.pdx .in{flex-wrap:nowrap;gap:10px}.pdx .marca{gap:7px;min-width:0}.pdx .lente{width:28px;height:28px;border-width:3px}.pdx .luz{width:8px;height:8px}.pdx .marca span.gbt{font-size:10px}.pdx .btn{font-size:9px;padding:10px 12px;flex-shrink:0}}
@@ -579,18 +529,70 @@ body{margin:0;background:#27040A}
 #cartas .regra .barra-pc .mini-v{flex:none;width:190px;max-width:none;height:40px;margin:0;border-radius:0;clip-path:inset(1px round 7px)}
 @media (max-width:480px){#cartas .regra .barra-pc{justify-content:space-evenly;gap:0;padding:0}#cartas .regra .bp-apps{display:none}}
 @media (max-width:760px){#cartas .regra .barra-pc .bp-band{display:none}}
+/* carrossel dos golpes na arena do "Agora É RPG": setas ou arrastar */
+#cartas .cg-titulo{font-family:var(--f-d);font-weight:900;font-size:clamp(22px,2.6vw,34px);line-height:1.15;letter-spacing:-.02em;color:#fff;margin:36px 0 20px;max-width:26ch;text-wrap:balance}
+#cartas .cg{position:relative;width:100%;container-type:inline-size;scroll-margin-top:170px}
+#cartas .cg-janela{position:relative;margin-inline:68px;overflow:hidden;display:grid;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+#cartas .cg-janela.pega{cursor:grabbing}
+#cartas .cg-slide{grid-area:1/1;min-width:0;transform:translateX(calc(var(--p,0)*100% + var(--dx,0px)));transition:transform .35s ease-out}
+#cartas .cg-janela.pega .cg-slide,#cartas .cg-slide.salta{transition:none}
+#cartas .cg-slide video{display:block;width:100%;aspect-ratio:1280/384;object-fit:cover;border-radius:12px;background:#1F2433;pointer-events:none}
+#cartas .cg-info{display:flex;flex-direction:column;align-items:center;gap:10px;padding-top:18px}
+#cartas .cg-nome{font-family:var(--f-d);font-weight:900;font-size:clamp(26px,3vw,36px);line-height:1;color:#fff;letter-spacing:-.02em}
+#cartas .cg-chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+#cartas .cg .chip{font-family:var(--f-px);font-size:12px;letter-spacing:.06em;padding:5px 10px;border-radius:6px;color:#1E2333;white-space:nowrap}
+#cartas .cg .chip.quem{background:#6E1222;color:#F3E6E8}
+#cartas .cg-seta{position:absolute;top:calc((100cqw - 136px)*.15 - 26px);width:52px;height:52px;border-radius:50%;border:0;padding:0;display:grid;place-items:center;background:#FFCB05;color:#2B3350;box-shadow:0 4px 0 #A88600;cursor:pointer;z-index:2}
+#cartas .cg-seta.ant{left:0}#cartas .cg-seta.prox{right:0}
+#cartas .cg-seta:active{translate:0 3px;box-shadow:0 1px 0 #A88600}
+#cartas .cg button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+#cartas .cg-pontos{display:flex;justify-content:center;margin-top:8px}
+#cartas .cg-pontos button{width:32px;height:40px;border:0;padding:0;background:none;cursor:pointer;display:grid;place-items:center}
+#cartas .cg-pontos button::before{content:"";width:12px;height:12px;border-radius:50%;background:#8A2234}
+#cartas .cg-pontos button[aria-current=true]::before{background:#FFCB05}
+@media (max-width:760px){#cartas .cg-janela{margin-inline:0}#cartas .cg-seta{width:44px;height:44px;top:calc(100cqw*.15 - 22px)}#cartas .cg-seta.ant{left:-10px}#cartas .cg-seta.prox{right:-10px}#cartas .cg .chip{font-size:11px;padding:5px 8px}}
+@media (prefers-reduced-motion: reduce){#cartas .cg-slide{transition:none}}
 </style>
 
 
 <script>
+/* carrossel dos golpes: setas, arrastar (mouse ou dedo), bolinhas e teclado; dá a volta */
 (function(){
-  var ids=['cartas','golpes'];
+  var cg=document.querySelector('.cg'); if(!cg) return;
+  var jan=cg.querySelector('.cg-janela'), sl=[].slice.call(cg.querySelectorAll('.cg-slide')), pt=[].slice.call(cg.querySelectorAll('.cg-pontos button')), n=sl.length, at=0, x0=null, dx=0;
+  function pos(){
+    sl.forEach(function(s,k){
+      var p=((k-at+2+n)%n)-2, antes=parseInt(s.style.getPropertyValue('--p')||p,10);
+      s.classList.toggle('salta',Math.abs(p-antes)>2);
+      s.style.setProperty('--p',p); s.setAttribute('aria-hidden',p?'true':'false');
+    });
+    pt.forEach(function(b,k){b.setAttribute('aria-current',k===at?'true':'false');});
+  }
+  function ir(k){at=(k+n)%n;pos();}
+  cg.querySelector('.ant').onclick=function(){ir(at-1);};
+  cg.querySelector('.prox').onclick=function(){ir(at+1);};
+  pt.forEach(function(b,k){b.onclick=function(){ir(k);};});
+  cg.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){ir(at-1);e.preventDefault();}if(e.key==='ArrowRight'){ir(at+1);e.preventDefault();}});
+  jan.addEventListener('pointerdown',function(e){if(e.button) return;x0=e.clientX;dx=0;jan.classList.add('pega');try{jan.setPointerCapture(e.pointerId);}catch(x){}});
+  jan.addEventListener('pointermove',function(e){if(x0===null) return;dx=e.clientX-x0;jan.style.setProperty('--dx',dx+'px');});
+  function solta(e){
+    if(x0===null) return; x0=null; jan.classList.remove('pega'); jan.style.setProperty('--dx','0px');
+    if(e.type==='pointerup'&&Math.abs(dx)>Math.min(60,jan.clientWidth*.15)) ir(at+(dx<0?1:-1));
+  }
+  jan.addEventListener('pointerup',solta); jan.addEventListener('pointercancel',solta);
+  pos();
+  if(location.hash==='#golpes') window.addEventListener('load',function(){setTimeout(function(){cg.scrollIntoView();},50);});
+})();
+</script>
+<script>
+(function(){
+  var ids=['cartas'];
   var calmo=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var vistos=new Set();
   function videosDa(sec){return Array.prototype.slice.call(sec.querySelectorAll('video'));}
   function mostrar(){
     var h=(location.hash||'').replace('#','');
-    h=(h==='golpes')?'golpes':'cartas';
+    h='cartas';
     ids.forEach(function(id){
       var s=document.getElementById(id); if(!s) return;
       s.hidden=(id!==h);
@@ -629,7 +631,7 @@ body{margin:0;background:#27040A}
     c.addEventListener('pointermove',function(ev){var r=c.getBoundingClientRect();var x=(ev.clientX-r.left)/r.width-.5;var y=(ev.clientY-r.top)/r.height-.5;c.classList.add('mexendo');c.style.setProperty('--ry',(x*26).toFixed(1)+'deg');c.style.setProperty('--rx',(-y*26).toFixed(1)+'deg');c.style.setProperty('--mx',((x+.5)*100).toFixed(0)+'%');c.style.setProperty('--my',((y+.5)*100).toFixed(0)+'%');c.style.setProperty('--hx',((x+.5)*300).toFixed(0)+'%');c.style.setProperty('--lift','-12px');c.style.setProperty('--zoom','1.08');});
     c.addEventListener('pointerleave',function(){c.classList.remove('mexendo');c.style.setProperty('--ry','0deg');c.style.setProperty('--rx','0deg');c.style.setProperty('--lift','0px');c.style.setProperty('--zoom','1');});
   });
-  window.addEventListener('hashchange',function(){var h=(location.hash||'').replace('#','');mostrar();if(h==='cartas'||h==='golpes'||!h){window.scrollTo(0,0);}else{var el=document.getElementById(h);if(el)el.scrollIntoView();}});
+  window.addEventListener('hashchange',function(){var h=(location.hash||'').replace('#','');mostrar();if(h==='cartas'||!h){window.scrollTo(0,0);}else{var el=document.getElementById(h);if(el)el.scrollIntoView();}});
   coletar(); mostrar();
   window.addEventListener('load',function(){window.scrollTo(0,0);parallax();});
   window.scrollTo(0,0);
