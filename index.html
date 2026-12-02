@@ -555,6 +555,15 @@ body{background:#4A0912}
 #cartas .conta .aviso.erro{color:#FFB3B3}
 #cartas .conta .aviso.ok{color:#9BE7A4}
 @media (max-width:760px){#cartas .conta{grid-template-columns:minmax(0,1fr)}}
+
+/* abertura centrada (dev 01/12: todos os títulos no centro, conteúdo logo abaixo) */
+#cartas .hero{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;gap:24px}
+#cartas .hero > div:first-child{display:flex;flex-direction:column;align-items:center}
+#cartas .hero h1{max-width:18ch}
+#cartas .hero p{margin-inline:auto}
+#cartas .hero .linha-btn{justify-content:center}
+.carta .nm{white-space:nowrap}
+.carta .nm span{overflow:hidden;text-overflow:clip}
 </style>
 
 
