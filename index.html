@@ -312,10 +312,19 @@ h1,h2,h3{text-wrap:balance}
   </div>
   <div class="sec in centro" style="padding-top:0">
     <div><span class="rot">KANTO DE VERDADE</span><h2>Kanto, No Canto Da Sua Tela</h2><p>Todas as rotas, os 151 Pokémon, os golpes, as lutas de ginásio originais e muito mais!</p></div>
-    <div class="fichario">
-      <div class="bolso mapa"><img class="px" src="img/kanto.png" alt="O mapa de Kanto usado no jogo"></div>
-      <div class="bolso"><img class="px" src="img/t_brock.png" alt=""><span>Brock</span></div><div class="bolso"><img class="px" src="img/t_misty.png" alt=""><span>Misty</span></div><div class="bolso"><img class="px" src="img/t_surge.png" alt=""><span>Surge</span></div>
-      <div class="bolso"><img class="px" src="img/t_erika.png" alt=""><span>Erika</span></div><div class="bolso"><img class="px" src="img/t_koga.png" alt=""><span>Koga</span></div><div class="bolso"><img class="px" src="img/t_sabrina.png" alt=""><span>Sabrina</span></div>
+    <div class="cg cg-telas" role="region" aria-roledescription="carrossel" aria-label="Telas do jogo">
+      <div class="cg-janela">
+        <div class="cg-slide" role="group" aria-label="Mapa De Kanto"><div class="cg-palco"><img src="img/kanto.png" width="1000" height="750" alt="O mapa de Kanto usado no jogo" draggable="false"></div>
+          <div class="cg-info"><b class="cg-nome">Mapa De Kanto</b></div></div>
+        <div class="cg-slide" role="group" aria-label="Forja"><div class="cg-palco"><img src="img/tela_forja.webp" width="1150" height="535" alt="A tela da Forja: melhorar, fundir e energias" draggable="false"></div>
+          <div class="cg-info"><b class="cg-nome">Forja</b></div></div>
+        <div class="cg-slide" role="group" aria-label="Árvore Do Treinador"><div class="cg-palco"><img src="img/tela_arvore.webp" width="1150" height="535" alt="A tela da Árvore Do Treinador, no ramo Captura" draggable="false"></div>
+          <div class="cg-info"><b class="cg-nome">Árvore Do Treinador</b></div></div>
+        <div class="cg-slide" role="group" aria-label="Ficha Do Pokémon"><div class="cg-palco"><img src="img/tela_ficha.webp" width="838" height="535" alt="A Ficha do Charizard com os itens equipados, a relíquia, os golpes e os stats" draggable="false"></div>
+          <div class="cg-info"><b class="cg-nome">Ficha Do Pokémon</b></div></div>
+      </div>
+      <button type="button" class="cg-seta ant" aria-label="Tela anterior"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M15 4 7 12l8 8" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="cg-seta prox" aria-label="Próxima tela"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M9 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <div class="cg-pontos"><button type="button" aria-label="Ver Mapa De Kanto"></button><button type="button" aria-label="Ver Forja"></button><button type="button" aria-label="Ver Árvore Do Treinador"></button><button type="button" aria-label="Ver Ficha Do Pokémon"></button></div>
     </div>
   </div>
   <div class="sec in centro" style="padding-top:0">
@@ -333,7 +342,7 @@ h1,h2,h3{text-wrap:balance}
     <h3 class="cg-titulo">Golpes Com Animações Autorais E Efeitos Incríveis!</h3>
     <div class="cg" id="golpes" role="region" aria-roledescription="carrossel" aria-label="Golpes do jogo">
       <div class="cg-janela">
-        <div class="cg-slide" role="group" aria-label="GOTCHA!"><video class="vid" src="vid/gotcha.mp4" poster="vid/gotcha.jpg" autoplay muted loop playsinline preload="auto" aria-label="Captura com pokébola e a tela GOTCHA"></video>
+        <div class="cg-slide" role="group" aria-label="GOTCHA!"><video class="vid" src="vid/gotcha_v2.mp4" poster="vid/gotcha_v2.jpg" autoplay muted loop playsinline preload="auto" aria-label="Captura com pokébola e a tela GOTCHA"></video>
           <div class="cg-info"><b class="cg-nome">GOTCHA!</b><div class="cg-chips"><span class="chip" style="background:#E3350D;color:#FFFFFF">CAPTURA</span><span class="chip quem">POKÉ BALL</span></div></div></div>
         <div class="cg-slide" role="group" aria-label="Blizzard"><video class="vid" src="vid/blizzard.mp4" poster="vid/blizzard.jpg" muted loop playsinline preload="metadata" aria-label="Articuno usando Blizzard na Floresta de Viridian"></video>
           <div class="cg-info"><b class="cg-nome">Blizzard</b><div class="cg-chips"><span class="chip" style="background:#80DEEA">GELO</span><span class="chip quem">ARTICUNO</span><span class="chip quem">EM ÁREA</span></div></div></div>
@@ -361,10 +370,7 @@ h1,h2,h3{text-wrap:balance}
   </div>
   <div class="sec in centro" style="padding-top:0">
     <div><span class="rot">FEITO EM PÚBLICO</span><h2>Feito Por Dois Treinadores No Brasil.</h2><p>Dud e Duws, amantes de Pokémon como você, constroem o PokeTaskBar junto com a comunidade. Toda decisão, todo número e toda versão nova passa pelo Discord para ser conversada com os jogadores!</p></div>
-    <div class="treinadores">
-      <div class="ctr"><b>Dud</b><div class="ar"><img class="px" src="img/dud_v2.png" alt="Dud"></div><span>Jigglypuff canta, eu toco, ninguém vê o fim do show</span></div>
-      <div class="ctr"><b>Duws</b><div class="ar"><img class="px" src="img/duws_v2.png" alt="Duws"></div><span>Juntando 1 milhão pra comprar a bicicleta</span></div>
-    </div>
+    <div class="gal dois"><div class="t"><img class="px" src="img/dud_v2.png" alt="Dud"><span>Dud</span><p>Jigglypuff canta, eu toco, ninguém vê o fim do show</p></div><div class="t"><img class="px" src="img/duws_v2.png" alt="Duws"><span>Duws</span><p>Juntando 1 milhão pra comprar a bicicleta</p></div></div>
   </div>
   <div class="sec in centro" style="padding-top:0"><span class="rot">SEU TREINADOR</span><h2>Dez Visuais, Cores À Sua Escolha.</h2><p style="margin-bottom:28px">Escolha o seu treinador e pinte as peças dele no jogo.</p><div class="gal"><div class="t"><img class="px" src="img/av_menino_gorro.png" alt="Treinador Gorro"><span>Gorro</span></div><div class="t"><img class="px" src="img/av_menino_trilheiro.png" alt="Treinador Trilheiro"><span>Trilheiro</span></div><div class="t"><img class="px" src="img/av_menino_pesquisador.png" alt="Treinador Pesquisador"><span>Pesquisador</span></div><div class="t"><img class="px" src="img/av_menino_moletom.png" alt="Treinador Moletom"><span>Moletom</span></div><div class="t"><img class="px" src="img/av_menino_guarda.png" alt="Treinador Guarda"><span>Guarda</span></div><div class="t"><img class="px" src="img/av_menina_lua.png" alt="Treinador Lua"><span>Lua</span></div><div class="t"><img class="px" src="img/av_menina_coques.png" alt="Treinador Coques"><span>Coques</span></div><div class="t"><img class="px" src="img/av_menina_boina.png" alt="Treinador Boina"><span>Boina</span></div><div class="t"><img class="px" src="img/av_menina_atleta.png" alt="Treinador Atleta"><span>Atleta</span></div><div class="t"><img class="px" src="img/av_menina_macacao.png" alt="Treinador Macacão"><span>Macacão</span></div></div></div>
   <div class="sec in centro" id="conta" style="padding-top:0">
@@ -552,13 +558,36 @@ body{margin:0;background:#27040A}
 #cartas .cg-pontos button[aria-current=true]::before{background:#FFCB05}
 @media (max-width:760px){#cartas .cg-janela{margin-inline:0}#cartas .cg-seta{width:44px;height:44px;top:calc(100cqw*.15 - 22px)}#cartas .cg-seta.ant{left:-10px}#cartas .cg-seta.prox{right:-10px}#cartas .cg .chip{font-size:11px;padding:5px 8px}}
 @media (prefers-reduced-motion: reduce){#cartas .cg-slide{transition:none}}
+/* carrossel das telas do jogo (seção Kanto) */
+#cartas .cg-telas{margin-top:28px}
+#cartas .cg-palco{display:grid;place-items:center;aspect-ratio:9/5;background:#6E1222;border-radius:18px;padding:14px;box-shadow:inset 0 0 0 2px #8A2234;pointer-events:none}
+#cartas .cg-palco img{display:block;min-width:0;min-height:0;width:auto;height:auto;max-width:100%;max-height:100%;border-radius:10px}
+#cartas .cg-telas .cg-janela{max-width:900px;margin-inline:auto}
+#cartas .cg-telas{max-width:1036px}
+#cartas .cg-telas .cg-seta{top:calc((100cqw - 136px)*.27778 - 26px)}
+@media (max-width:1035px){#cartas .cg-telas .cg-janela{margin-inline:68px}}
+@media (max-width:760px){#cartas .cg-telas .cg-janela{margin-inline:0}#cartas .cg-palco{padding:8px;border-radius:12px;aspect-ratio:8/5}#cartas .cg-palco img{border-radius:6px}#cartas .cg-telas .cg-seta{top:calc(100cqw*.625 + 8px)}}
+/* Dud e Duws no mesmo formato dos dez treinadores */
+#cartas .centro .gal.dois{width:100%;max-width:458px;margin:32px auto 0;grid-template-columns:repeat(2,minmax(0,1fr))}
+#cartas .gal.dois > div{justify-content:flex-start}
+#cartas .gal.dois p{margin:0;font-size:13px;line-height:1.4;color:#1E2333;text-align:center;text-wrap:balance}
+/* toda carta que se move com o mouse reluz: reflexo no cursor, faixa de luz e brilho em volta */
+#cartas .gal > div,#cartas .bolso{position:relative;transform:perspective(700px) translateY(var(--lift,0px)) scale(var(--zoom,1)) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .18s ease-out,box-shadow .18s ease-out}
+#cartas .gal > div::before,#cartas .bolso::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:4;opacity:0;transition:opacity .2s}
+#cartas .gal > div::before{inset:-5px}
+#cartas .carta::before,#cartas .gal > div::before,#cartas .bolso::before{background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.6),rgba(255,255,255,0) 50%),linear-gradient(115deg,rgba(255,255,255,0) 30%,rgba(255,214,64,.4) 40%,rgba(255,255,255,.75) 48%,rgba(110,225,255,.4) 56%,rgba(220,130,255,.3) 62%,rgba(255,255,255,0) 72%) var(--mx,50%) 50%/260% 100% no-repeat}
+#cartas .gal > div.mexendo::before,#cartas .bolso.mexendo::before{opacity:1}
+#cartas .carta.mexendo,#cartas .gal > div.mexendo,#cartas .bolso.mexendo{z-index:5!important;box-shadow:0 0 0 2px rgba(255,236,150,.9),0 0 34px rgba(255,214,64,.6),0 26px 50px rgba(0,0,0,.55)}
+#cartas .gal > div::before,#cartas .bolso::before{z-index:0}
+#cartas .gal > div > *,#cartas .bolso > *{position:relative;z-index:1}
+#cartas .carta::before{background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.32),rgba(255,255,255,0) 45%),linear-gradient(115deg,rgba(255,255,255,0) 40%,rgba(255,226,110,.2) 45%,rgba(255,255,255,.42) 49%,rgba(130,230,255,.22) 53%,rgba(255,255,255,0) 59%) var(--mx,50%) 50%/260% 100% no-repeat}
+@media (prefers-reduced-motion:reduce){#cartas .gal > div,#cartas .bolso{transform:none}}
 </style>
 
 
 <script>
-/* carrossel dos golpes: setas, arrastar (mouse ou dedo), bolinhas e teclado; dá a volta */
-(function(){
-  var cg=document.querySelector('.cg'); if(!cg) return;
+/* carrosséis (telas do jogo e golpes): setas, arrastar (mouse ou dedo), bolinhas e teclado; dá a volta */
+document.querySelectorAll('.cg').forEach(function(cg){
   var jan=cg.querySelector('.cg-janela'), sl=[].slice.call(cg.querySelectorAll('.cg-slide')), pt=[].slice.call(cg.querySelectorAll('.cg-pontos button')), n=sl.length, at=0, x0=null, dx=0;
   function pos(){
     sl.forEach(function(s,k){
@@ -568,7 +597,10 @@ body{margin:0;background:#27040A}
     });
     pt.forEach(function(b,k){b.setAttribute('aria-current',k===at?'true':'false');});
   }
-  function ir(k){at=(k+n)%n;pos();}
+  function doInicio(){var v=sl[at].querySelector('video'); if(v){try{v.currentTime=0;}catch(x){}}}
+  function ir(k){at=(k+n)%n;pos();doInicio();}
+  /* chegou na tela: o vídeo da vez começa do começo (a pokébola sendo jogada) */
+  if('IntersectionObserver' in window) new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting) doInicio();});},{threshold:.4}).observe(jan);
   cg.querySelector('.ant').onclick=function(){ir(at-1);};
   cg.querySelector('.prox').onclick=function(){ir(at+1);};
   pt.forEach(function(b,k){b.onclick=function(){ir(k);};});
@@ -581,8 +613,8 @@ body{margin:0;background:#27040A}
   }
   jan.addEventListener('pointerup',solta); jan.addEventListener('pointercancel',solta);
   pos();
-  if(location.hash==='#golpes') window.addEventListener('load',function(){setTimeout(function(){cg.scrollIntoView();},50);});
-})();
+  if(cg.id&&location.hash==='#'+cg.id) window.addEventListener('load',function(){setTimeout(function(){cg.scrollIntoView();},50);});
+});
 </script>
 <script>
 (function(){
@@ -627,7 +659,7 @@ body{margin:0;background:#27040A}
   window.addEventListener('scroll',function(){if(!pendente){pendente=true;requestAnimationFrame(parallax);}},{passive:true});
   window.addEventListener('resize',function(){requestAnimationFrame(parallax);});
   // cartas inclinam com o mouse
-  document.querySelectorAll('.carta,.ctr').forEach(function(c){
+  document.querySelectorAll('.carta,.gal > div,.bolso').forEach(function(c){
     c.addEventListener('pointermove',function(ev){var r=c.getBoundingClientRect();var x=(ev.clientX-r.left)/r.width-.5;var y=(ev.clientY-r.top)/r.height-.5;c.classList.add('mexendo');c.style.setProperty('--ry',(x*26).toFixed(1)+'deg');c.style.setProperty('--rx',(-y*26).toFixed(1)+'deg');c.style.setProperty('--mx',((x+.5)*100).toFixed(0)+'%');c.style.setProperty('--my',((y+.5)*100).toFixed(0)+'%');c.style.setProperty('--hx',((x+.5)*300).toFixed(0)+'%');c.style.setProperty('--lift','-12px');c.style.setProperty('--zoom','1.08');});
     c.addEventListener('pointerleave',function(){c.classList.remove('mexendo');c.style.setProperty('--ry','0deg');c.style.setProperty('--rx','0deg');c.style.setProperty('--lift','0px');c.style.setProperty('--zoom','1');});
   });
