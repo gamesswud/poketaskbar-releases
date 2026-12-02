@@ -307,7 +307,7 @@ h1,h2,h3{text-wrap:balance}
       <span class="rot">O FORMATO</span><h2>Diversão No Canto Da Sua Tela!</h2>
       <video class="arena-v vid" src="vid/arena_loop.mp4" poster="vid/arena_loop.jpg" autoplay muted loop playsinline preload="auto" aria-label="A arena do jogo em ação, com o time shiny"></video>
       <div class="texto-formato"><p class="lin">O jogo fica em uma tela pequena.</p><p class="lin">Posicione onde quiser!</p><p class="lin">Tem até um <b>Modo Mini</b> que cabe na sua barra de tarefas!</p></div>
-      <video class="mini-v" src="vid/mini.mp4" poster="vid/mini.jpg" autoplay muted loop playsinline preload="auto" aria-label="O Modo Mini do jogo: o time marchando e lutando num cartão de 190 por 40 pixels"></video>
+      <div class="barra-pc"><div class="bp-apps" aria-hidden="true"><img src="img/barra_iniciar.png" width="44" height="48" alt=""><img src="img/barra_busca.png" width="268" height="48" alt=""><img src="img/barra_i0.png" width="44" height="48" alt=""><img src="img/barra_i1.png" width="44" height="48" alt=""><img src="img/barra_i2.png" width="44" height="48" alt=""><img src="img/barra_i3.png" width="44" height="48" alt=""></div><video class="mini-v" src="vid/mini.mp4" poster="vid/mini.jpg" autoplay muted loop playsinline preload="auto" aria-label="O Modo Mini do jogo: o time marchando e lutando num cartão de 190 por 40 pixels"></video><div class="bp-fim" aria-hidden="true"><img class="bp-band" src="img/barra_bandeja.png" width="184" height="48" alt=""><img src="img/barra_relogio.png" width="76" height="48" alt=""></div></div>
     </div>
   </div>
   <div class="sec in centro" style="padding-top:0">
@@ -570,6 +570,14 @@ body{margin:0;background:#27040A}
 #cartas .regra .arena-v{width:100%;max-width:1000px}
 #cartas .regra .texto-formato{margin-top:24px}
 #cartas .regra .mini-v{margin-top:10px}
+/* Modo Mini encaixado numa barra de tarefas de verdade (pedacos da barra do dev, 1:1) */
+#cartas .regra .barra-pc{display:flex;align-items:center;width:100%;max-width:1000px;height:48px;margin:18px auto 0;background:url(img/barra_fundo.png) repeat-x;border-radius:6px;overflow:hidden;padding-inline:4px;gap:8px}
+#cartas .regra .barra-pc img{display:block;width:auto;height:48px;flex:none;border-radius:0;background:none}
+#cartas .regra .bp-apps{flex:1 1 0;min-width:0;height:48px;display:flex;flex-wrap:wrap;overflow:hidden;justify-content:flex-start}
+#cartas .regra .bp-fim{display:flex;flex:none}
+#cartas .regra .barra-pc .mini-v{flex:none;width:190px;max-width:none;height:40px;margin:0;border-radius:0;clip-path:inset(1px round 7px)}
+@media (max-width:480px){#cartas .regra .barra-pc{justify-content:space-evenly;gap:0;padding:0}#cartas .regra .bp-apps{display:none}}
+@media (max-width:760px){#cartas .regra .barra-pc .bp-band{display:none}}
 </style>
 
 
